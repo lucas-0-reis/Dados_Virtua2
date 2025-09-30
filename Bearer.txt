@@ -1,0 +1,17 @@
+curl -H "Authorization: Bearer token-backup-456" https://fd9f43be0fc4.ngrok-free.app/api/cliente/64625591368
+
+curl -H "Authorization: Bearer token-backup-456" https://fd9f43be0fc4.ngrok-free.app/api/cliente/64625591368/operacoes/
+
+
+179.179.245.226
+
+curl -H "Authorization: Bearer token-backup-456" "https://c501-191-33-50-77.ngrok-free.app/api/cliente/06268114302/simulacao?banco=2003&condicoes=1"
+
+
+curl -H "Authorization: Bearer token-backup-456" "https://38e4-179-179-238-211.ngrok-free.app/api/cliente/03337266347/finalizar-negociacao?condicoes=1&banco=2004"
+
+
+curl -H "Authorization: Bearer token-backup-456" "https://38e4-179-179-238-211.ngrok-free.app/api/cliente/03337266347/boleto/86586/pdf"
+
+
+curl -H "Authorization: Bearer token-backup-456" "https://38e4-179-179-238-211.ngrok-free.app/api/cliente/03337266347/boleto/86586/pdf" --output boleto_86586.pdf
